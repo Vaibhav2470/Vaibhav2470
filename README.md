@@ -2,7 +2,6 @@
 
 💻 Software Developer | Automation Test Engineer | .NET Developer
 
----
 
 ## 🚀 About Me
 
@@ -12,7 +11,7 @@
 * ⚙️ Experienced in **CI/CD, Git, Jenkins**
 * 🌱 Currently learning **Advanced Automation & Cloud Testing**
 
----
+
 ## 💻 Tech Stack:
 ![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white)
 ![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white)
@@ -48,7 +47,6 @@ Git | Jenkins | Azure DevOps | JIRA | ALM
 
 .NET | Enact | React
 
----
 
 ## 🧠 LeetCode Practice
 
@@ -73,19 +71,19 @@ https://leetcode.com/Vaibhav2470/
 
 ![GitHub Streak](https://streak-stats.demolab.com/?user=Vaibhav2470&theme=tokyonight&hide_border=true)
 
----
+
 
 ## 🔥 GitHub Contribution Streak
 
 ![GitHub Streak](https://streak-stats.demolab.com/?user=Vaibhav2470&theme=radical)
 
----
+
 
 ## 🏆 GitHub Trophies
 
 ![trophy](https://trophy.ryglcloud.net/?username=Vaibhav2470)
 
----
+
 
 ## 🏆 GitHub Achievements
 
@@ -94,14 +92,14 @@ https://leetcode.com/Vaibhav2470/
 ![Repos](https://img.shields.io/badge/Public%20Repos-22-blue?style=for-the-badge)
 ![Issues](https://img.shields.io/github/issues/Vaibhav2470/Vaibhav2470?style=for-the-badge)
 
----
+
 
 ## 🔥 Most Used Languages
 
 ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=java&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) 
 
----
+
 
 ## 🌐 Connect with Me:
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/Vaibhav2470) 
